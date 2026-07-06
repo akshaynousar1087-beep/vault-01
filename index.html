@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akshay & Bismi — Our World</title>
+  <meta name="theme-color" content="#556B2F" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="assets/icon-180.png" />
+  <link rel="icon" href="assets/icon-32.png" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <img src="assets/app-icon.png" class="brand-icon" alt="App icon" />
+      <img src="assets/signature.png" class="signature" alt="Akshay and Bismi" />
+      <p class="brand-sub">OUR WORLD</p>
+      <nav>
+        <a href="#home" class="active">⌂ Home</a>
+        <a href="#gallery">▧ Gallery</a>
+        <a href="#notes">♡ Notes</a>
+      </nav>
+      <p class="side-quote">“In your arms is my favorite place to be.”</p>
+    </aside>
+
+    <main class="main" id="home">
+      <section class="hero-card">
+        <div class="hero-copy">
+          <p class="eyebrow">PRIVATE MEMORY VAULT</p>
+          <h1>Akshay & Bismi</h1>
+          <p>Just you, me, and our beautiful world. Add photos, save memories, open them beautifully, and delete anytime.</p>
+          <div class="actions">
+            <label class="primary-btn">+ Add Photos<input id="photoInput" type="file" accept="image/*" multiple hidden /></label>
+            <button id="installBtn" class="soft-btn" hidden>Install App</button>
+          </div>
+        </div>
+        <img src="assets/hero.jpeg" class="hero-img" alt="Couple illustration" />
+      </section>
+
+      <section class="stats">
+        <article><span id="photoCount">0</span><small>Photos</small></article>
+        <article><span id="favoriteCount">0</span><small>Favorites</small></article>
+        <article><span>11 Sep 2024</span><small>Together Since</small></article>
+      </section>
+
+      <section class="content-grid">
+        <div class="gallery-panel" id="gallery">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">OUR GALLERY</p>
+              <h2>Memories</h2>
+            </div>
+            <div class="tools">
+              <input id="searchInput" type="search" placeholder="Search captions..." />
+              <select id="sortSelect"><option value="newest">Latest First</option><option value="oldest">Oldest First</option></select>
+            </div>
+          </div>
+          <div id="emptyState" class="empty-state">
+            <img src="assets/memory-1.jpeg" alt="Sample memory" />
+            <h3>Your gallery is ready</h3>
+            <p>Add your first photo and start building your private world.</p>
+          </div>
+          <div id="galleryGrid" class="gallery-grid"></div>
+        </div>
+
+        <aside class="right-panel">
+          <div class="note-card" id="notes">
+            <h3>Today’s Note</h3>
+            <textarea id="noteInput" placeholder="Write something for Bismi..."></textarea>
+            <button id="saveNoteBtn" class="soft-btn">Save Note</button>
+          </div>
+          <div class="date-card">
+            <h3>Special Date</h3>
+            <strong>11 September 2024</strong>
+            <p>Every day with you is a beautiful chapter.</p>
+          </div>
+          <div class="palette-card">
+            <h3>Our Colors</h3>
+            <div class="swatches"><span></span><span></span><span></span></div>
+            <small>#556B2F · #FFFDD0 · #D4AF37</small>
+          </div>
+        </aside>
+      </section>
+    </main>
+  </div>
+
+  <dialog id="viewer" class="viewer">
+    <button id="closeViewer" class="close-btn">×</button>
+    <img id="viewerImg" alt="Selected memory" />
+    <div class="viewer-tools">
+      <input id="captionInput" placeholder="Add a caption..." />
+      <button id="saveCaptionBtn" class="soft-btn">Save</button>
+      <button id="favoriteBtn" class="soft-btn">♡ Favorite</button>
+      <button id="deletePhotoBtn" class="danger-btn">Delete</button>
+    </div>
+  </dialog>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
